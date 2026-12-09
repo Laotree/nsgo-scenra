@@ -1,6 +1,6 @@
 # Scenra website
 
-The site at <https://oneo-me.github.io/nsgo-scenra/>: the product page and a
+The site at <https://scenra.nsgo.dev/>: the product page and a
 privacy note in English and Simplified Chinese, in light and dark appearances.
 It says what Scenra does and links the app's download to the latest GitHub
 release. It follows the template of [Agio's site](https://github.com/oneo-me/nsgo-agio/tree/main/website),
@@ -12,7 +12,7 @@ screenshot lightbox and the mobile menu.
 bun install
 bun run dev          # http://localhost:4321/
 bun run build        # typecheck, then build dist/
-bun run preview      # serve dist/ at /nsgo-scenra/
+bun run preview      # serve dist/
 bun run screenshots  # retake src/assets/screens/ from Scenra's demo build (macOS)
 bun run og           # redraw public/og.png and public/og-zh.png (macOS)
 bun run video        # render the 5:7 promo video into video/ (macOS)
@@ -34,10 +34,10 @@ first paint, so a stored choice does not flash the other one.
 
 ## Base path
 
-The site is published under the repository's GitHub Pages project URL, so a
-production build uses `/nsgo-scenra/`; the dev server uses `/`. A custom domain
-sets both explicitly, along with the Umami script's `data-domains` in
-`src/layouts/Layout.astro`:
+The site is served at <https://scenra.nsgo.dev/>, at `/`. A fork or preview
+deploy can override the address with `SITE_URL` and `BASE_PATH`, which the
+workflow passes from `actions/configure-pages`, and update the Umami script's
+`data-domains` in `src/layouts/Layout.astro`:
 
 ```sh
 SITE_URL=https://scenra.example BASE_PATH=/ bun run build

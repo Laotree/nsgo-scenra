@@ -18,7 +18,7 @@ Each folder tab is an editor: a sidebar of the folder's Scenra files, the file s
 | `cmd/scenra/` | The app: window, tabs, Home tab, menu, settings, agents, statistics, the website's demo build, QuickLook extensions and its own `locales/`. |
 | `cmd/scenra/resources/skills/` | `scenra`, teaching agents the format anywhere, and `scenra-app`, teaching them the app's server. |
 | `tools/iconsgen/` | Generates the Lucide icon names `flowfile` accepts and the map `scenraview` draws them from. |
-| `website/` | The official static site in English and Simplified Chinese, deployed to GitHub Pages. |
+| `website/` | The official static site in English and Simplified Chinese, deployed to GitHub Pages at scenra.nsgo.dev. |
 
 ## Boundaries
 
