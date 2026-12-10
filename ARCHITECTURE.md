@@ -63,4 +63,5 @@ Each folder tab is an editor: a sidebar of the folder's Scenra files, the file s
 | [`flowfile` package comment](flowfile/) | Changing the Scenra file format |
 | [Projects](docs/architecture/projects.md) | Changing how a folder's files, components, outlets, pictures, catalogs or variables fit together |
 | [Editor](docs/architecture/editor.md) | Changing tabs, saving, the canvas, playing designs, the assistant or the server |
+| [3D models](docs/architecture/models.md) | Building or changing the `model` element, how Kiln is linked or how agents make 3D objects |
 | [Command line](docs/architecture/cli.md) | Changing the `scenra` command, the control server or how it finds the app |
